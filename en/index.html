@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autoplik — car repair in Piaseczno</title>
+    <!-- Англійська версія. Структура й класи ті самі, що в ../index.html, змінено лише текст.
+         Стилі беремо з папки вище: ../style.css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="alternate" hreflang="uk" href="https://oleglogunov6.github.io/autoplik/">
+    <link rel="alternate" hreflang="pl" href="https://oleglogunov6.github.io/autoplik/pl/">
+    <link rel="alternate" hreflang="en" href="https://oleglogunov6.github.io/autoplik/en/">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <div class="site-header__brand">
+                <a class="plate plate--small" href="#top" aria-label="Autoplik, back to top">
+                    <span class="plate__country">PL</span>
+                    <span class="plate__number">AUTOPLIK</span>
+                </a>
+                <nav class="lang" aria-label="Language">
+                    <a class="lang__link" href="../index.html" hreflang="uk" lang="uk">UA</a>
+                    <a class="lang__link" href="../pl/index.html" hreflang="pl" lang="pl">PL</a>
+                    <a class="lang__link lang__link--current" href="index.html" aria-current="page">EN</a>
+                </nav>
+            </div>
+            <nav class="nav">
+                <a class="nav__link" href="#prices">Prices</a>
+                <a class="nav__link" href="#how">How it works</a>
+                <a class="nav__link" href="#booking">Book</a>
+                <a class="nav__link" href="#contacts">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="top">
+            <div class="container">
+                <div class="plate plate--big" aria-hidden="true">
+                    <span class="plate__country">PL</span>
+                    <span class="plate__number">AUTOPLIK</span>
+                </div>
+                <h1 class="hero__title">We fix your car and tell you the price before we start</h1>
+                <p class="hero__text">
+                    Autoplik car service in Piaseczno. Diagnostics, brakes, oil, tyres, air conditioning.
+                    We don't replace anything without your OK.
+                </p>
+                <div class="hero__actions">
+                    <a class="button button--primary" href="#booking">Book a repair</a>
+                    <a class="button button--ghost" href="tel:+48123456789">+48 123 456 789</a>
+                </div>
+                <p class="hero__hours">Mon–Fri 8:00–18:00, Sat 9:00–14:00</p>
+            </div>
+        </section>
+
+        <section class="section" id="prices">
+            <div class="container">
+                <h2 class="section__title">Labour prices</h2>
+                <p class="section__text">
+                    Prices don't include parts. We'll source parts from trusted suppliers or fit your own.
+                </p>
+
+                <ul class="price-list">
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Computer diagnostics</h3>
+                            <p class="price-list__note">We read the error codes and explain what to do about them. About 30 min.</p>
+                        </div>
+                        <p class="price-list__price">from 100 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Oil and filter change</h3>
+                            <p class="price-list__note">Our oil or yours. About 40 min, you can wait on site.</p>
+                        </div>
+                        <p class="price-list__price">from 80 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Brake pads and discs</h3>
+                            <p class="price-list__note">One axle. We check the calipers and brake fluid. 1–2 h.</p>
+                        </div>
+                        <p class="price-list__price">from 150 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Tyre change, 4 wheels</h3>
+                            <p class="price-list__note">Seasonal swap with balancing. About 1 h.</p>
+                        </div>
+                        <p class="price-list__price">from 140 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Air conditioning service</h3>
+                            <p class="price-list__note">Leak test, regas, cleaning. About 1 h.</p>
+                        </div>
+                        <p class="price-list__price">from 220 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Suspension</h3>
+                            <p class="price-list__note">Suspension check and wheel alignment.</p>
+                        </div>
+                        <p class="price-list__price">from 150 zł</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section section--dark" id="how">
+            <div class="container">
+                <h2 class="section__title">How a repair works</h2>
+                <ol class="steps">
+                    <li class="steps__item">
+                        <span class="steps__number">1</span>
+                        <h3 class="steps__title">Book</h3>
+                        <p class="steps__text">Use the form below or call us. We'll find a time that suits you.</p>
+                    </li>
+                    <li class="steps__item">
+                        <span class="steps__number">2</span>
+                        <h3 class="steps__title">Bring your car</h3>
+                        <p class="steps__text">We take a look and give you the price before any work starts.</p>
+                    </li>
+                    <li class="steps__item">
+                        <span class="steps__number">3</span>
+                        <h3 class="steps__title">Approve the repair</h3>
+                        <p class="steps__text">If we find anything else, we call you first.</p>
+                    </li>
+                    <li class="steps__item">
+                        <span class="steps__number">4</span>
+                        <h3 class="steps__title">Pick up your car</h3>
+                        <p class="steps__text">Along with the old parts and an itemised receipt.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section" id="booking">
+            <div class="container">
+                <h2 class="section__title">Book a repair</h2>
+                <p class="section__text">Leave your number and we'll call you back within one working day.</p>
+
+                <form class="booking" action="#" method="post">
+                    <div class="field">
+                        <label class="field__label" for="name">Name</label>
+                        <input class="field__input" type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="phone">Phone</label>
+                        <input class="field__input" type="tel" id="phone" name="phone" placeholder="+48" autocomplete="tel" required>
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="car">Car: make, model, year</label>
+                        <input class="field__input" type="text" id="car" name="car" placeholder="Skoda Octavia, 2015">
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="plate">Registration number</label>
+                        <input class="field__input field__input--plate" type="text" id="plate" name="plate" placeholder="WPI 12345">
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="service">Service</label>
+                        <select class="field__input" id="service" name="service">
+                            <option value="diagnostics">Computer diagnostics</option>
+                            <option value="oil">Oil and filter change</option>
+                            <option value="brakes">Brakes</option>
+                            <option value="tires">Tyre change</option>
+                            <option value="ac">Air conditioning service</option>
+                            <option value="suspension">Suspension</option>
+                            <option value="other">Other, I'll describe it below</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="date">Preferred date</label>
+                        <input class="field__input" type="date" id="date" name="date">
+                    </div>
+                    <div class="field field--wide">
+                        <label class="field__label" for="comment">What's wrong with the car</label>
+                        <textarea class="field__input" id="comment" name="comment" rows="4" placeholder="For example: knocking at the front right over potholes"></textarea>
+                    </div>
+                    <div class="field field--wide">
+                        <button class="button button--primary" type="submit">Book a repair</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="section section--light" id="contacts">
+            <div class="container">
+                <h2 class="section__title">Contact</h2>
+                <div class="contacts">
+                    <div class="contacts__item">
+                        <h3 class="contacts__title">Address</h3>
+                        <p class="contacts__text">ul. Mechaników 10<br>Piaseczno, near Warsaw</p>
+                    </div>
+                    <div class="contacts__item">
+                        <h3 class="contacts__title">Opening hours</h3>
+                        <p class="contacts__text">Mon–Fri 8:00–18:00<br>Sat 9:00–14:00<br>Sun closed</p>
+                    </div>
+                    <div class="contacts__item">
+                        <h3 class="contacts__title">Phone</h3>
+                        <p class="contacts__text"><a class="contacts__link" href="tel:+48123456789">+48 123 456 789</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="site-footer__text">© 2026 Autoplik. A learning project by Oleh Lohunov; the business and contact details are fictional.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

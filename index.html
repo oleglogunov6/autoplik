@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автоплік — автосервіс у Пясечні</title>
+    <!-- Шрифти з Google Fonts: Fira Sans (текст) і Fira Sans Extra Condensed (заголовки, номерний знак).
+         Обидва мають кирилицю. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= ШАПКА ================= -->
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <!-- Логотип — маленький номерний знак (модифікатор plate--small) -->
+            <a class="plate plate--small" href="#top" aria-label="Автоплік, на початок сторінки">
+                <span class="plate__country">PL</span>
+                <span class="plate__number">AUTOPLIK</span>
+            </a>
+            <nav class="nav">
+                <a class="nav__link" href="#prices">Ціни</a>
+                <a class="nav__link" href="#how">Як працюємо</a>
+                <a class="nav__link" href="#booking">Запис</a>
+                <a class="nav__link" href="#contacts">Контакти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= ГОЛОВНИЙ ЕКРАН (hero) ================= -->
+        <section class="hero" id="top">
+            <div class="container">
+                <div class="plate plate--big" aria-hidden="true">
+                    <span class="plate__country">PL</span>
+                    <span class="plate__number">AUTOPLIK</span>
+                </div>
+                <h1 class="hero__title">Ремонтуємо авто й називаємо ціну до початку роботи</h1>
+                <p class="hero__text">
+                    Автосервіс «Автоплік» у Пясечні. Діагностика, гальма, мастило, шини, кондиціонер.
+                    Без вашої згоди нічого не міняємо.
+                </p>
+                <div class="hero__actions">
+                    <a class="button button--primary" href="#booking">Записатися на ремонт</a>
+                    <a class="button button--ghost" href="tel:+48123456789">+48 123 456 789</a>
+                </div>
+                <p class="hero__hours">Пн–Пт 8:00–18:00, Сб 9:00–14:00</p>
+            </div>
+        </section>
+
+        <!-- ================= ЦІНИ ================= -->
+        <!-- Прайс — як дошка з цінами на стіні майстерні.
+             Кожен рядок — grid з двох колонок: опис (1fr) і ціна (auto) -->
+        <section class="section" id="prices">
+            <div class="container">
+                <h2 class="section__title">Ціни на роботу</h2>
+                <p class="section__text">
+                    Ціни без запчастин. Деталі підберемо в перевірених постачальників або поставимо ваші.
+                </p>
+
+                <ul class="price-list">
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Комп'ютерна діагностика</h3>
+                            <p class="price-list__note">Зчитуємо помилки й пояснюємо, що з ними робити. Близько 30 хв.</p>
+                        </div>
+                        <p class="price-list__price">від 100 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Заміна мастила й фільтра</h3>
+                            <p class="price-list__note">Мастило наше або ваше. Близько 40 хв, можна зачекати на місці.</p>
+                        </div>
+                        <p class="price-list__price">від 80 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Гальмівні колодки й диски</h3>
+                            <p class="price-list__note">Одна вісь. Перевіряємо супорти й гальмівну рідину. 1–2 год.</p>
+                        </div>
+                        <p class="price-list__price">від 150 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Шиномонтаж, 4 колеса</h3>
+                            <p class="price-list__note">Сезонна заміна з балансуванням. Близько 1 год.</p>
+                        </div>
+                        <p class="price-list__price">від 140 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Сервіс кондиціонера</h3>
+                            <p class="price-list__note">Перевірка на витік, заправка, чистка. Близько 1 год.</p>
+                        </div>
+                        <p class="price-list__price">від 220 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Ходова частина</h3>
+                            <p class="price-list__note">Діагностика підвіски й розвал-сходження.</p>
+                        </div>
+                        <p class="price-list__price">від 150 zł</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ================= ЯК ПРАЦЮЄМО ================= -->
+        <!-- Тут номери доречні: це справжня послідовність кроків, тому <ol> -->
+        <section class="section section--dark" id="how">
+            <div class="container">
+                <h2 class="section__title">Як проходить ремонт</h2>
+                <ol class="steps">
+                    <li class="steps__item">
+                        <span class="steps__number">1</span>
+                        <h3 class="steps__title">Запишіться</h3>
+                        <p class="steps__text">Через форму нижче або телефоном. Підберемо зручний час.</p>
+                    </li>
+                    <li class="steps__item">
+                        <span class="steps__number">2</span>
+                        <h3 class="steps__title">Привезіть авто</h3>
+                        <p class="steps__text">Подивимось і назвемо ціну до початку роботи.</p>
+                    </li>
+                    <li class="steps__item">
+                        <span class="steps__number">3</span>
+                        <h3 class="steps__title">Погодьте ремонт</h3>
+                        <p class="steps__text">Якщо знайдемо ще щось, спершу подзвонимо вам.</p>
+                    </li>
+                    <li class="steps__item">
+                        <span class="steps__number">4</span>
+                        <h3 class="steps__title">Заберіть авто</h3>
+                        <p class="steps__text">Разом зі старими деталями й чеком за кожну позицію.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ================= ЗАПИС (форма з уроку 2) ================= -->
+        <!-- ⚠️ Форма поки нікуди не надсилає дані.
+             Відправку навчимося робити на модулях з JavaScript і Node.js. -->
+        <section class="section" id="booking">
+            <div class="container">
+                <h2 class="section__title">Запис на ремонт</h2>
+                <p class="section__text">Залиште номер, і ми передзвонимо протягом робочого дня.</p>
+
+                <form class="booking" action="#" method="post">
+                    <!-- label for="..." = id="..." у input. Клік по підпису ставить курсор у поле -->
+                    <div class="field">
+                        <label class="field__label" for="name">Ім'я</label>
+                        <input class="field__input" type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="phone">Телефон</label>
+                        <input class="field__input" type="tel" id="phone" name="phone" placeholder="+48" autocomplete="tel" required>
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="car">Авто: марка, модель, рік</label>
+                        <input class="field__input" type="text" id="car" name="car" placeholder="Skoda Octavia, 2015">
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="plate">Номер авто</label>
+                        <!-- Модифікатор: поле виглядає як номерний знак -->
+                        <input class="field__input field__input--plate" type="text" id="plate" name="plate" placeholder="WPI 12345">
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="service">Послуга</label>
+                        <select class="field__input" id="service" name="service">
+                            <option value="diagnostics">Комп'ютерна діагностика</option>
+                            <option value="oil">Заміна мастила й фільтра</option>
+                            <option value="brakes">Гальма</option>
+                            <option value="tires">Шиномонтаж</option>
+                            <option value="ac">Сервіс кондиціонера</option>
+                            <option value="suspension">Ходова частина</option>
+                            <option value="other">Інше, опишу в коментарі</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="date">Бажана дата</label>
+                        <input class="field__input" type="date" id="date" name="date">
+                    </div>
+                    <!-- field--wide: поле на всю ширину сітки (grid-column: 1 / -1) -->
+                    <div class="field field--wide">
+                        <label class="field__label" for="comment">Що турбує</label>
+                        <textarea class="field__input" id="comment" name="comment" rows="4" placeholder="Наприклад: стукає спереду справа на ямах"></textarea>
+                    </div>
+                    <div class="field field--wide">
+                        <button class="button button--primary" type="submit">Записатися на ремонт</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- ================= КОНТАКТИ ================= -->
+        <section class="section section--light" id="contacts">
+            <div class="container">
+                <h2 class="section__title">Контакти</h2>
+                <div class="contacts">
+                    <div class="contacts__item">
+                        <h3 class="contacts__title">Адреса</h3>
+                        <p class="contacts__text">вул. Механіків 10<br>Пясечно, біля Варшави</p>
+                    </div>
+                    <div class="contacts__item">
+                        <h3 class="contacts__title">Години роботи</h3>
+                        <p class="contacts__text">Пн–Пт 8:00–18:00<br>Сб 9:00–14:00<br>Нд вихідний</p>
+                    </div>
+                    <div class="contacts__item">
+                        <h3 class="contacts__title">Телефон</h3>
+                        <p class="contacts__text"><a class="contacts__link" href="tel:+48123456789">+48 123 456 789</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= ПІДВАЛ ================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="site-footer__text">© 2026 Автоплік. Навчальний проєкт Oleh Lohunov, сервіс і контакти вигадані.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

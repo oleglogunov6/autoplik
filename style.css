@@ -1,0 +1,375 @@
+/* =========================================================
+   «АВТОПЛІК» — сайт автосервісу
+
+   Тут лише те, що вже було на уроках 1–8:
+   box model, flex, grid, семантика, BEM.
+
+   Кольори (палітра):
+   #2b2f33  асфальт        — текст, темні блоки
+   #e9ebec  бетон          — фон сторінки
+   #ffffff  білий          — номерний знак, поля форми
+   #f2c230  сигнальний жовтий — головні кнопки (лише вони!)
+   #1d3f9e  синій з номера — смужка PL, посилання
+   #5b6770  сірий          — другорядний текст
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Fira Sans', Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+    color: #2b2f33;
+    background-color: #e9ebec;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Fira Sans Extra Condensed', 'Arial Narrow', sans-serif;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+/* Видима рамка, коли ходиш по сторінці клавішею Tab */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #f2c230;
+    outline-offset: 2px;
+}
+
+/* Контейнер — центрує вміст і обмежує ширину */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== НОМЕРНИЙ ЗНАК (блок plate) — головна «фішка» сайту ===== */
+.plate {
+    display: inline-flex;           /* flex, але сам блок займає ширину вмісту, а не весь ряд */
+    background-color: #ffffff;
+    border: 3px solid #2b2f33;
+    border-radius: 8px;
+    overflow: hidden;               /* синя смужка не вилазить за закруглені кути */
+    text-decoration: none;
+    color: #2b2f33;
+}
+
+.plate__country {
+    display: flex;
+    align-items: flex-end;          /* «PL» внизу смужки, як на справжньому номері */
+    justify-content: center;
+    background-color: #1d3f9e;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.plate__number {
+    font-family: 'Fira Sans Extra Condensed', 'Arial Narrow', sans-serif;
+    font-weight: 600;
+    line-height: 1;
+}
+
+/* Маленький знак у шапці */
+.plate--small .plate__country {
+    padding: 2px 5px;
+    font-size: 10px;
+}
+
+.plate--small .plate__number {
+    padding: 4px 10px;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+/* Великий знак на головному екрані */
+.plate--big {
+    border-width: 4px;
+    border-radius: 12px;
+    margin-bottom: 32px;
+}
+
+.plate--big .plate__country {
+    padding: 8px 10px;
+    font-size: 16px;
+}
+
+.plate--big .plate__number {
+    padding: 10px 20px 6px;
+    font-size: 56px;
+    white-space: nowrap;            /* номер завжди в один рядок, навіть на телефоні */
+    letter-spacing: 4px;
+}
+
+/* ===== ШАПКА ===== */
+.site-header {
+    background-color: #2b2f33;
+    padding: 12px 0;
+}
+
+.site-header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;                /* на телефоні меню переноситься під логотип */
+    gap: 12px;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;                  /* 6px між рядами, 20px між посиланнями */
+}
+
+.nav__link {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav__link:hover {
+    color: #f2c230;
+}
+
+/* ===== ГОЛОВНИЙ ЕКРАН ===== */
+.hero {
+    background-color: #2b2f33;
+    color: #ffffff;
+    padding: 56px 0 72px;
+}
+
+.hero__title {
+    max-width: 14em;                /* короткі рядки читаються легше */
+    margin: 0 0 16px;
+    font-size: 48px;
+}
+
+.hero__text {
+    max-width: 34em;
+    margin: 0 0 28px;
+    color: #d5d9dc;
+}
+
+.hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero__hours {
+    margin: 20px 0 0;
+    color: #aab3ba;
+    font-size: 15px;
+}
+
+/* ===== КНОПКИ (блок button) ===== */
+.button {
+    display: inline-block;
+    padding: 14px 24px;
+    border: 2px solid #f2c230;
+    border-radius: 6px;
+    font-family: inherit;           /* кнопки за замовчуванням мають свій шрифт — беремо наш */
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button--primary {
+    background-color: #f2c230;
+    color: #2b2f33;
+}
+
+.button--primary:hover {
+    background-color: #ffd54f;
+}
+
+.button--ghost {
+    background-color: transparent;
+    color: #ffffff;
+    border-color: #5b6770;
+}
+
+.button--ghost:hover {
+    border-color: #ffffff;
+}
+
+/* ===== СЕКЦІЇ (блок section) ===== */
+.section {
+    padding: 64px 0;
+}
+
+.section--dark {
+    background-color: #2b2f33;
+    color: #ffffff;
+}
+
+.section--light {
+    background-color: #ffffff;
+}
+
+.section__title {
+    margin: 0 0 12px;
+    font-size: 36px;
+}
+
+.section__text {
+    max-width: 38em;
+    margin: 0 0 32px;
+    color: #5b6770;
+}
+
+/* ===== ПРАЙС (блок price-list) ===== */
+.price-list {
+    list-style: none;               /* без крапок-маркерів */
+    margin: 0;
+    padding: 0;
+    border-top: 3px solid #2b2f33;
+}
+
+.price-list__item {
+    display: grid;
+    grid-template-columns: 1fr auto;    /* опис забирає все місце, ціна — скільки треба */
+    gap: 20px;
+    align-items: baseline;
+    padding: 18px 0;
+    border-bottom: 1px dashed #9aa4ab;
+}
+
+.price-list__name {
+    margin: 0 0 4px;
+    font-size: 24px;
+}
+
+.price-list__note {
+    margin: 0;
+    color: #5b6770;
+}
+
+.price-list__price {
+    margin: 0;
+    font-family: 'Fira Sans Extra Condensed', 'Arial Narrow', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    white-space: nowrap;            /* «від 100 zł» не розривається на два рядки */
+}
+
+/* ===== КРОКИ (блок steps) ===== */
+.steps {
+    list-style: none;
+    margin: 32px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 32px;
+}
+
+.steps__number {
+    display: block;
+    font-family: 'Fira Sans Extra Condensed', 'Arial Narrow', sans-serif;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1;
+    color: #f2c230;
+}
+
+.steps__title {
+    margin: 8px 0;
+    font-size: 24px;
+}
+
+.steps__text {
+    margin: 0;
+    color: #d5d9dc;
+}
+
+/* ===== ФОРМА ЗАПИСУ (блок booking + блок field) ===== */
+.booking {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 760px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;         /* підпис над полем */
+    gap: 6px;
+}
+
+.field--wide {
+    grid-column: 1 / -1;            /* від першої до останньої лінії сітки = на всю ширину */
+}
+
+.field__label {
+    font-weight: 600;
+}
+
+.field__input {
+    padding: 12px;
+    border: 2px solid #9aa4ab;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 17px;
+    color: #2b2f33;
+}
+
+.field__input:hover {
+    border-color: #2b2f33;
+}
+
+/* Поле номера — як номерний знак */
+.field__input--plate {
+    border-color: #2b2f33;
+    border-left: 14px solid #1d3f9e;    /* синя смужка зліва */
+    font-family: 'Fira Sans Extra Condensed', 'Arial Narrow', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.field--wide .button {
+    align-self: flex-start;         /* у flex-стовпчику кнопка інакше розтягнеться на всю ширину */
+}
+
+/* ===== КОНТАКТИ (блок contacts) ===== */
+.contacts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 32px;
+}
+
+.contacts__title {
+    margin: 0 0 8px;
+    font-size: 22px;
+}
+
+.contacts__text {
+    margin: 0;
+}
+
+.contacts__link {
+    color: #1d3f9e;
+    font-weight: 600;
+}
+
+/* ===== ПІДВАЛ ===== */
+.site-footer {
+    background-color: #2b2f33;
+    color: #aab3ba;
+    padding: 24px 0;
+    font-size: 15px;
+}
+
+.site-footer__text {
+    margin: 0;
+}

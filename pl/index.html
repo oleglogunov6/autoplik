@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autoplik — warsztat samochodowy w Piasecznie</title>
+    <!-- Польська версія. Структура й класи ті самі, що в ../index.html, змінено лише текст.
+         Стилі беремо з папки вище: ../style.css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="alternate" hreflang="uk" href="https://oleglogunov6.github.io/autoplik/">
+    <link rel="alternate" hreflang="pl" href="https://oleglogunov6.github.io/autoplik/pl/">
+    <link rel="alternate" hreflang="en" href="https://oleglogunov6.github.io/autoplik/en/">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <div class="site-header__brand">
+                <a class="plate plate--small" href="#top" aria-label="Autoplik, na początek strony">
+                    <span class="plate__country">PL</span>
+                    <span class="plate__number">AUTOPLIK</span>
+                </a>
+                <nav class="lang" aria-label="Język">
+                    <a class="lang__link" href="../index.html" hreflang="uk" lang="uk">UA</a>
+                    <a class="lang__link lang__link--current" href="index.html" aria-current="page">PL</a>
+                    <a class="lang__link" href="../en/index.html" hreflang="en" lang="en">EN</a>
+                </nav>
+            </div>
+            <nav class="nav">
+                <a class="nav__link" href="#prices">Cennik</a>
+                <a class="nav__link" href="#how">Jak pracujemy</a>
+                <a class="nav__link" href="#booking">Rezerwacja</a>
+                <a class="nav__link" href="#contacts">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="top">
+            <div class="container">
+                <div class="plate plate--big" aria-hidden="true">
+                    <span class="plate__country">PL</span>
+                    <span class="plate__number">AUTOPLIK</span>
+                </div>
+                <h1 class="hero__title">Naprawiamy auta i podajemy cenę przed rozpoczęciem pracy</h1>
+                <p class="hero__text">
+                    Warsztat samochodowy „Autoplik” w Piasecznie. Diagnostyka, hamulce, olej, opony, klimatyzacja.
+                    Bez Twojej zgody niczego nie wymieniamy.
+                </p>
+                <div class="hero__actions">
+                    <a class="button button--primary" href="#booking">Umów naprawę</a>
+                    <a class="button button--ghost" href="tel:+48123456789">+48 123 456 789</a>
+                </div>
+                <p class="hero__hours">Pon.–pt. 8:00–18:00, sob. 9:00–14:00</p>
+            </div>
+        </section>
+
+        <section class="section" id="prices">
+            <div class="container">
+                <h2 class="section__title">Cennik robocizny</h2>
+                <p class="section__text">
+                    Ceny bez części. Części dobierzemy u sprawdzonych dostawców albo zamontujemy Twoje.
+                </p>
+
+                <ul class="price-list">
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Diagnostyka komputerowa</h3>
+                            <p class="price-list__note">Odczytujemy błędy i wyjaśniamy, co z nimi zrobić. Około 30 min.</p>
+                        </div>
+                        <p class="price-list__price">od 100 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Wymiana oleju i filtra</h3>
+                            <p class="price-list__note">Nasz olej albo Twój. Około 40 min, można poczekać na miejscu.</p>
+                        </div>
+                        <p class="price-list__price">od 80 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Klocki i tarcze hamulcowe</h3>
+                            <p class="price-list__note">Jedna oś. Sprawdzamy zaciski i płyn hamulcowy. 1–2 godz.</p>
+                        </div>
+                        <p class="price-list__price">od 150 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Wymiana opon, 4 koła</h3>
+                            <p class="price-list__note">Sezonowa wymiana z wyważaniem. Około 1 godz.</p>
+                        </div>
+                        <p class="price-list__price">od 140 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Serwis klimatyzacji</h3>
+                            <p class="price-list__note">Kontrola szczelności, nabicie, odgrzybianie. Około 1 godz.</p>
+                        </div>
+                        <p class="price-list__price">od 220 zł</p>
+                    </li>
+                    <li class="price-list__item">
+                        <div>
+                            <h3 class="price-list__name">Zawieszenie</h3>
+                            <p class="price-list__note">Diagnostyka zawieszenia i ustawienie zbieżności kół.</p>
+                        </div>
+                        <p class="price-list__price">od 150 zł</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section section--dark" id="how">
+            <div class="container">
+                <h2 class="section__title">Jak wygląda naprawa</h2>
+                <ol class="steps">
+                    <li class="steps__item">
+                        <span class="steps__number">1</span>
+                        <h3 class="steps__title">Umów się</h3>
+                        <p class="steps__text">Przez formularz poniżej albo telefonicznie. Dobierzemy dogodny termin.</p>
+                    </li>
+                    <li class="steps__item">
+                        <span class="steps__number">2</span>
+                        <h3 class="steps__title">Przywieź auto</h3>
+                        <p class="steps__text">Obejrzymy je i podamy cenę przed rozpoczęciem pracy.</p>
+                    </li>
+                    <li class="steps__item">
+                        <span class="steps__number">3</span>
+                        <h3 class="steps__title">Zatwierdź naprawę</h3>
+                        <p class="steps__text">Jeśli znajdziemy coś jeszcze, najpierw do Ciebie zadzwonimy.</p>
+                    </li>
+                    <li class="steps__item">
+                        <span class="steps__number">4</span>
+                        <h3 class="steps__title">Odbierz auto</h3>
+                        <p class="steps__text">Razem ze starymi częściami i rachunkiem za każdą pozycję.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section" id="booking">
+            <div class="container">
+                <h2 class="section__title">Rezerwacja naprawy</h2>
+                <p class="section__text">Zostaw numer, a oddzwonimy w ciągu dnia roboczego.</p>
+
+                <form class="booking" action="#" method="post">
+                    <div class="field">
+                        <label class="field__label" for="name">Imię</label>
+                        <input class="field__input" type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="phone">Telefon</label>
+                        <input class="field__input" type="tel" id="phone" name="phone" placeholder="+48" autocomplete="tel" required>
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="car">Auto: marka, model, rok</label>
+                        <input class="field__input" type="text" id="car" name="car" placeholder="Skoda Octavia, 2015">
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="plate">Numer rejestracyjny</label>
+                        <input class="field__input field__input--plate" type="text" id="plate" name="plate" placeholder="WPI 12345">
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="service">Usługa</label>
+                        <select class="field__input" id="service" name="service">
+                            <option value="diagnostics">Diagnostyka komputerowa</option>
+                            <option value="oil">Wymiana oleju i filtra</option>
+                            <option value="brakes">Hamulce</option>
+                            <option value="tires">Wymiana opon</option>
+                            <option value="ac">Serwis klimatyzacji</option>
+                            <option value="suspension">Zawieszenie</option>
+                            <option value="other">Inne, opiszę w komentarzu</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label class="field__label" for="date">Preferowana data</label>
+                        <input class="field__input" type="date" id="date" name="date">
+                    </div>
+                    <div class="field field--wide">
+                        <label class="field__label" for="comment">Co się dzieje z autem</label>
+                        <textarea class="field__input" id="comment" name="comment" rows="4" placeholder="Np. stuka z przodu po prawej na dziurach"></textarea>
+                    </div>
+                    <div class="field field--wide">
+                        <button class="button button--primary" type="submit">Umów naprawę</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="section section--light" id="contacts">
+            <div class="container">
+                <h2 class="section__title">Kontakt</h2>
+                <div class="contacts">
+                    <div class="contacts__item">
+                        <h3 class="contacts__title">Adres</h3>
+                        <p class="contacts__text">ul. Mechaników 10<br>Piaseczno k. Warszawy</p>
+                    </div>
+                    <div class="contacts__item">
+                        <h3 class="contacts__title">Godziny otwarcia</h3>
+                        <p class="contacts__text">Pon.–pt. 8:00–18:00<br>Sob. 9:00–14:00<br>Niedziela nieczynne</p>
+                    </div>
+                    <div class="contacts__item">
+                        <h3 class="contacts__title">Telefon</h3>
+                        <p class="contacts__text"><a class="contacts__link" href="tel:+48123456789">+48 123 456 789</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="site-footer__text">© 2026 Autoplik. Projekt szkoleniowy Oleh Lohunov, warsztat i dane kontaktowe są fikcyjne.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -10,17 +10,31 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <!-- Кажемо Google, що в сторінки є версії іншими мовами -->
+    <link rel="alternate" hreflang="uk" href="https://oleglogunov6.github.io/autoplik/">
+    <link rel="alternate" hreflang="pl" href="https://oleglogunov6.github.io/autoplik/pl/">
+    <link rel="alternate" hreflang="en" href="https://oleglogunov6.github.io/autoplik/en/">
 </head>
 <body>
 
     <!-- ================= ШАПКА ================= -->
     <header class="site-header">
         <div class="container site-header__inner">
-            <!-- Логотип — маленький номерний знак (модифікатор plate--small) -->
-            <a class="plate plate--small" href="#top" aria-label="Автоплік, на початок сторінки">
-                <span class="plate__country">PL</span>
-                <span class="plate__number">AUTOPLIK</span>
-            </a>
+            <!-- Логотип і перемикач мов разом: на телефоні вони в одному ряду, а меню під ними -->
+            <div class="site-header__brand">
+                <!-- Логотип — маленький номерний знак (модифікатор plate--small) -->
+                <a class="plate plate--small" href="#top" aria-label="Автоплік, на початок сторінки">
+                    <span class="plate__country">PL</span>
+                    <span class="plate__number">AUTOPLIK</span>
+                </a>
+                <!-- Перемикач мов. Кожна мова — окрема сторінка: index.html, pl/index.html, en/index.html.
+                     aria-current="page" і модифікатор --current позначають мову, яка відкрита зараз -->
+                <nav class="lang" aria-label="Мова">
+                    <a class="lang__link lang__link--current" href="index.html" aria-current="page">UA</a>
+                    <a class="lang__link" href="pl/index.html" hreflang="pl" lang="pl">PL</a>
+                    <a class="lang__link" href="en/index.html" hreflang="en" lang="en">EN</a>
+                </nav>
+            </div>
             <nav class="nav">
                 <a class="nav__link" href="#prices">Ціни</a>
                 <a class="nav__link" href="#how">Як працюємо</a>

@@ -169,6 +169,42 @@ textarea:focus-visible {
     font-size: 15px;
 }
 
+/* ===== ЛОГОТИП + МОВИ (у шапці) ===== */
+.site-header__brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* ===== ПЕРЕМИКАЧ МОВ (блок lang) ===== */
+.lang {
+    display: flex;
+    gap: 4px;
+}
+
+.lang__link {
+    padding: 2px 7px;
+    border-radius: 4px;
+    color: #aab3ba;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.lang__link:hover {
+    color: #ffffff;
+}
+
+/* Мова, яка відкрита зараз — жовта, як головні кнопки */
+.lang__link--current {
+    background-color: #f2c230;
+    color: #2b2f33;
+}
+
+.lang__link--current:hover {
+    color: #2b2f33;
+}
+
 /* ===== КНОПКИ (блок button) ===== */
 .button {
     display: inline-block;
